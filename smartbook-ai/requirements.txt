@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+motor
+google-generativeai
+python-dotenv
+pydantic
+pydantic-settings
+PyJWT

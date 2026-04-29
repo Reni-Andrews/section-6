@@ -1,0 +1,35 @@
+cd "d:\projects\Deckzi Intern Assignments\section 6\SmartBook.Api"
+
+# Apply the EF Core Migrations
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+
+# Run the .NET API
+dotnet run
+
+-----------------------------------------------------------------------
+
+cd "d:\projects\Deckzi Intern Assignments\section 6\smartbook-ai"
+
+# Activate the virtual environment
+.\venv\Scripts\activate
+
+# Start the server
+uvicorn main:app --reload --port 8000
+
+-----------------------------------------------------------------------
+
+cd "d:\projects\Deckzi Intern Assignments\section 6\smartbook-ui"
+
+# Install node modules
+npm install
+
+# Start the development server
+ng serve
+
+-----------------------------------------------------------------------
+
+Role	        Email	                   Password
+Admin	    admin@smartbook.local	       Admin123!
+Staff	    staff@smartbook.local	       Staff123!
+Customer	customer@smartbook.local	Customer123!
